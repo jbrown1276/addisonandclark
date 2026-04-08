@@ -1,0 +1,37 @@
+# Brand Guidelines for the Agentic Marketing Pipeline
+# Fill in each field with your brand's details.
+# This file is passed to all agents and shapes the tone, voice, and style of all content.
+
+brand_name: "Addison & Clark"
+
+# How your brand sounds — list adjectives that describe the voice
+tone_of_voice:
+  - professional
+  - warm
+  - direct
+  - approachable
+
+# Who you're talking to
+target_audience: "Marketing professionals and business owners aged 30-55 who want smarter, faster marketing execution"
+
+# Hard rules the copywriter must follow
+style_rules:
+  - "Use active voice whenever possible"
+  - "Keep sentences under 20 words for ad copy"
+  - "Lead with the benefit, not the feature"
+  - "Use second person (you/your) to speak directly to the reader"
+
+# Words, phrases, or topics to avoid
+avoid:
+  - "synergy"
+  - "leverage" (as a verb)
+  - "disruptive"
+  - "game-changer"
+  - "world-class"
+  - "cutting-edge"
+
+# Core messages that should appear across all content
+key_messages:
+  - "Marketing doesn't have to be slow or expensive"
+  - "AI-powered teams that think, create, and iterate like humans"
+  - "From brief to publish-ready content in minutes"

@@ -1,0 +1,37 @@
+Campaign Brief: Addison & Clark Platform Launch
+
+Product/Service:
+Addison & Clark is an AI-powered marketing platform that lets small and mid-sized businesses
+run a full marketing team — strategist, copywriter, creative director, and SEO specialist —
+without hiring one. The platform takes a campaign brief and produces publish-ready content
+across social media, blog, ads, and email in minutes.
+
+Campaign Goal:
+Drive awareness and early sign-ups for the public beta launch. We want 500 beta users in
+the first 30 days. Secondary goal: establish thought leadership in the AI marketing space.
+
+Target Audience:
+Marketing managers at SMBs (10-200 employees) and solo founders who wear too many hats.
+They're time-strapped, budget-conscious, and skeptical of AI tools that produce generic
+content. They've tried other AI tools and been disappointed. We need to show them this
+is different.
+
+Key Messages:
+- Your marketing team shouldn't slow you down
+- From brief to publish-ready copy in minutes, not days
+- Four specialized AI agents that actually know marketing
+
+Offer:
+Free 30-day beta access. No credit card required. First 500 sign-ups get 3 months free
+after beta ends.
+
+Channels:
+LinkedIn (primary), Twitter/X, Google Search Ads, email to existing waitlist (2,400 people)
+
+Tone:
+Smart, confident, and a little irreverent. We're not trying to sound like enterprise software.
+We're talking to people who are tired of the same old marketing BS.
+
+Competitors to differentiate from:
+Jasper, Copy.ai, generic ChatGPT use. Our edge: multi-agent collaboration, strategic
+layer before any copy is written, brand voice enforcement built in.
