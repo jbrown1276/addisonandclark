@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>InSync Training — Adapting to the Hybrid Work Model</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<script src="deck-stage.js"></script>
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+/* ── SHARED ─────────────────────────────────────────── */
+section {
+  width: 1920px; height: 1080px;
+  font-family: 'Montserrat', sans-serif;
+  position: relative; overflow: hidden;
+}
+.eyebrow {
+  font-size: 24px; font-weight: 700; letter-spacing: 0.14em;
+  text-transform: uppercase; color: #00b9f5; margin-bottom: 16px;
+}
+.accent-bar {
+  width: 56px; height: 4px; background: #00b9f5;
+  border-radius: 2px; margin-bottom: 36px;
+}
+.accent-bar-gold { background: #eda113; }
+.logo-bug {
+  position: absolute; bottom: 48px; right: 64px;
+}
+.logo-bug img { height: 36px; opacity: 0.7; }
+
+/* ── SLIDE 1: TITLE ─────────────────────────────────── */
+.s1 { background: #032b43; }
+
+
+.s1 .content { position: absolute; z-index: 2;
+  position: absolute; left: 0; top: 0; bottom: 0; width: 860px;
+  padding: 100px 96px;
+  display: flex; flex-direction: column; justify-content: center;
+}
+.s1 .industry-tag {
+  display: inline-flex; align-items: center; gap: 10px;
+  background: rgba(0,185,245,0.15); border: 1px solid rgba(0,185,245,0.3);
+  border-radius: 4px; padding: 8px 20px;
+  font-size: 24px; font-weight: 700; letter-spacing: 0.1em;
+  text-transform: uppercase; color: #00b9f5; margin-bottom: 36px;
+  width: fit-content;
+}
+.s1 h1 {
+  font-size: 76px; font-weight: 900; color: white;
+  line-height: 1.0; letter-spacing: -0.02em; margin-bottom: 32px;
+  text-wrap: balance;
+}
+.s1 h1 span { color: #00b9f5; }
+.s1 p {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 26px; color: rgba(255,255,255,0.7);
+  line-height: 1.6; max-width: 580px; margin-bottom: 48px;
+}
+.s1 .logo { height: 44px; }
+.s1 .slide-label {
+  position: absolute; bottom: 52px; left: 96px;
+  font-size: 24px; font-weight: 600; letter-spacing: 0.08em;
+  color: rgba(255,255,255,0.25); text-transform: uppercase;
+}
+
+/* ── SLIDE 2: THE CHALLENGE ─────────────────────────── */
+.s2 { background: #f5f7fa; }
+.s2 .photo-col {
+  position: absolute; right: 0; top: 0; width: 820px; height: 100%;
+}
+.s2 .photo-col img {
+  width: 100%; height: 100%; object-fit: cover; object-position: center top;
+}
+.s2 .photo-col::after {
+  content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 200px;
+  background: linear-gradient(to right, #f5f7fa, transparent);
+}
+.s2 .content {
+  position: absolute; left: 0; top: 0; bottom: 0; width: 1100px;
+  padding: 96px 96px 96px;
+  display: flex; flex-direction: column; justify-content: center;
+}
+.s2 h2 {
+  font-size: 64px; font-weight: 900; color: #032b43;
+  letter-spacing: -0.02em; line-height: 1.05; margin-bottom: 32px;
+}
+.s2 .problem-box {
+  background: #032b43; border-radius: 8px; padding: 40px 48px;
+  max-width: 840px; margin-bottom: 40px;
+}
+.s2 .problem-box p {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 24px; color: rgba(255,255,255,0.82); line-height: 1.65;
+}
+.s2 .challenge-pills {
+  display: flex; gap: 16px; flex-wrap: wrap; max-width: 900px;
+}
+.s2 .pill {
+  background: white; border-radius: 4px; padding: 14px 24px;
+  box-shadow: 0 2px 8px rgba(3,43,67,0.10);
+  font-size: 24px; font-weight: 600; color: #044269;
+  border-left: 4px solid #0883cf;
+}
+
+/* ── SLIDE 3: CHALLENGES IDENTIFIED ─────────────────── */
+.s3 { background: #044269; }
+.s3 .bg-circle {
+  position: absolute; border-radius: 50%; pointer-events: none;
+  background: rgba(255,255,255,0.03);
+}
+.s3 .inner {
+  position: absolute; inset: 0;
+  padding: 80px 96px;
+  display: flex; flex-direction: column; justify-content: center;
+}
+.s3 h2 {
+  font-size: 56px; font-weight: 900; color: white;
+  letter-spacing: -0.02em; margin-bottom: 56px;
+}
+.s3 .grid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 28px;
+  max-width: 1600px;
+}
+.s3 .card {
+  background: rgba(255,255,255,0.07); border-radius: 8px;
+  padding: 40px 44px; display: flex; gap: 28px; align-items: flex-start;
+  border-top: 4px solid #0883cf;
+}
+.s3 .card:nth-child(2) { border-top-color: #00b9f5; }
+.s3 .card:nth-child(3) { border-top-color: #eda113; }
+.s3 .card:nth-child(4) { border-top-color: #3ba7bf; }
+.s3 .card-num {
+  font-size: 52px; font-weight: 900; color: rgba(255,255,255,0.12);
+  line-height: 1; flex-shrink: 0; margin-top: -4px;
+}
+.s3 .card-text h3 {
+  font-size: 28px; font-weight: 700; color: white; margin-bottom: 10px;
+}
+.s3 .card-text p {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 24px; color: rgba(255,255,255,0.65); line-height: 1.55;
+}
+
+/* ── SLIDE 4: OUR APPROACH ───────────────────────────── */
+.s4 { background: #032b43; }
+.s4 .top {
+  background: #044269;
+  padding: 64px 96px 56px;
+}
+.s4 .top h2 {
+  font-size: 56px; font-weight: 900; color: white; letter-spacing: -0.02em;
+}
+.s4 .top p {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 24px; color: rgba(255,255,255,0.65); margin-top: 12px;
+}
+.s4 .approach-grid {
+  display: grid; grid-template-columns: repeat(5, 1fr);
+  gap: 2px; background: rgba(255,255,255,0.05);
+  padding: 0; margin: 2px;
+}
+.s4 .approach-item {
+  background: #032b43; padding: 44px 36px;
+  display: flex; flex-direction: column; gap: 20px;
+}
+.s4 .approach-num {
+  font-size: 48px; font-weight: 900; color: rgba(255,255,255,0.08); line-height: 1;
+}
+.s4 .approach-icon {
+  width: 52px; height: 52px; border-radius: 8px;
+  display: flex; align-items: center; justify-content: center;
+}
+.s4 .approach-title {
+  font-size: 26px; font-weight: 700; color: white; line-height: 1.25;
+}
+.s4 .approach-desc {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 24px; color: rgba(255,255,255,0.55); line-height: 1.55;
+}
+
+/* ── SLIDE 5: APPROACH DETAIL ───────────────────────── */
+.s5 { background: #f5f7fa; }
+.s5 .layout { display: flex; height: 100%; }
+.s5 .left {
+  width: 640px; background: #032b43; padding: 80px 72px;
+  display: flex; flex-direction: column; justify-content: center;
+}
+.s5 .right {
+  flex: 1; padding: 80px 72px;
+  display: flex; flex-direction: column; justify-content: center; gap: 28px;
+}
+.s5 .left h2 {
+  font-size: 52px; font-weight: 900; color: white; letter-spacing: -0.02em;
+  line-height: 1.1; margin-bottom: 24px;
+}
+.s5 .left p {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 24px; color: rgba(255,255,255,0.65); line-height: 1.65;
+}
+.s5 .detail-card {
+  background: white; border-radius: 8px; padding: 36px 40px;
+  box-shadow: 0 2px 12px rgba(3,43,67,0.08);
+  display: flex; gap: 28px; align-items: flex-start;
+}
+.s5 .detail-icon {
+  width: 52px; height: 52px; border-radius: 8px; flex-shrink: 0;
+  display: flex; align-items: center; justify-content: center;
+}
+.s5 .detail-card h3 {
+  font-size: 26px; font-weight: 700; color: #032b43; margin-bottom: 8px;
+}
+.s5 .detail-card p {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 24px; color: #6e8699; line-height: 1.5;
+}
+.s5 .detail-card .tag {
+  display: inline-flex; padding: 4px 12px; border-radius: 9999px;
+  background: #e8f4fb; color: #0883cf;
+  font-size: 24px; font-weight: 700; letter-spacing: 0.06em;
+  text-transform: uppercase; margin-bottom: 10px;
+}
+
+/* ── SLIDE 6: RESULTS ───────────────────────────────── */
+.s6 { background: #032b43; }
+.s6 .photo {
+  position: absolute; right: 0; top: 0; width: 800px; height: 100%;
+  object-fit: cover; object-position: center;
+}
+.s6 .photo-overlay {
+  position: absolute; right: 0; top: 0; width: 800px; height: 100%;
+  background: linear-gradient(to right, #032b43 20%, rgba(3,43,67,0.6) 100%);
+}
+.s6 .content {
+  position: absolute; left: 0; top: 0; bottom: 0; width: 1140px;
+  padding: 80px 96px;
+  display: flex; flex-direction: column; justify-content: center;
+}
+.s6 h2 {
+  font-size: 60px; font-weight: 900; color: white;
+  letter-spacing: -0.02em; margin-bottom: 56px;
+}
+.s6 .results-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px;
+}
+.s6 .result-card {
+  background: rgba(255,255,255,0.06); border-radius: 8px; padding: 44px 40px;
+  border-top: 4px solid #0883cf;
+}
+.s6 .result-card:nth-child(2) { border-top-color: #00b9f5; }
+.s6 .result-card:nth-child(3) { border-top-color: #eda113; }
+.s6 .result-stat {
+  font-size: 80px; font-weight: 900; color: #00b9f5; line-height: 1; margin-bottom: 16px;
+}
+.s6 .result-card:nth-child(3) .result-stat { color: #eda113; }
+.s6 .result-title {
+  font-size: 28px; font-weight: 700; color: white; margin-bottom: 12px; line-height: 1.2;
+}
+.s6 .result-desc {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 24px; color: rgba(255,255,255,0.6); line-height: 1.55;
+}
+
+/* ── SLIDE 7: ACTIONABLE ADVICE ─────────────────────── */
+.s7 { background: #f5f7fa; }
+.s7 .top {
+  background: #044269; padding: 60px 96px;
+}
+.s7 .top h2 {
+  font-size: 52px; font-weight: 900; color: white; letter-spacing: -0.02em;
+}
+.s7 .top p {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 24px; color: rgba(255,255,255,0.6); margin-top: 8px;
+}
+.s7 .steps {
+  display: grid; grid-template-columns: repeat(4, 1fr);
+  gap: 20px; padding: 40px 96px;
+}
+.s7 .step {
+  background: white; border-radius: 8px; padding: 32px;
+  box-shadow: 0 2px 8px rgba(3,43,67,0.08);
+  display: flex; flex-direction: column; gap: 12px;
+}
+.s7 .step-num {
+  font-size: 40px; font-weight: 900; color: #e8ecf0; line-height: 1;
+}
+.s7 .step-title {
+  font-size: 24px; font-weight: 700; color: #032b43; line-height: 1.25;
+}
+.s7 .step-desc {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 24px; color: #6e8699; line-height: 1.5;
+}
+/* last 3 steps in bottom row */
+.s7 .steps-row2 {
+  display: grid; grid-template-columns: repeat(3, 1fr);
+  gap: 20px; padding: 0 96px 40px;
+}
+
+/* ── SLIDE 8: CTA ────────────────────────────────────── */
+.s8 { background: #032b43; }
+.s8 .bg-circle {
+  position: absolute; border-radius: 50%;
+  background: rgba(8,131,207,0.07); pointer-events: none;
+}
+.s8 { display: flex; align-items: center; justify-content: center; }
+.s8 .inner {
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+  text-align: center;
+  padding: 80px 160px;
+  width: 1920px;
+  position: relative; z-index: 1;
+}
+.s8 .logo { height: 52px; margin-bottom: 48px; }
+.s8 h2 {
+  font-size: 72px; font-weight: 900; color: white;
+  letter-spacing: -0.02em; line-height: 1.05; margin-bottom: 28px;
+  max-width: 1200px; text-wrap: balance;
+}
+.s8 h2 span { color: #00b9f5; }
+.s8 p {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 28px; color: rgba(255,255,255,0.65);
+  line-height: 1.6; max-width: 840px; margin-bottom: 56px;
+}
+.s8 .cta-row { display: flex; gap: 24px; justify-content: center; }
+.s8 .btn-primary {
+  background: #eda113; color: #032b43;
+  padding: 20px 52px; border-radius: 4px;
+  font-family: 'Montserrat', sans-serif; font-size: 24px; font-weight: 700;
+  letter-spacing: 0.04em; border: none; cursor: pointer;
+  text-decoration: none; display: inline-flex; align-items: center;
+}
+.s8 .btn-ghost {
+  background: transparent; color: white;
+  padding: 20px 52px; border-radius: 4px;
+  font-family: 'Montserrat', sans-serif; font-size: 24px; font-weight: 700;
+  letter-spacing: 0.04em;
+  border: 2px solid rgba(255,255,255,0.3);
+  text-decoration: none; display: inline-flex; align-items: center;
+}
+.s8 .stats {
+  display: flex; gap: 80px; margin-top: 72px;
+  padding-top: 56px; border-top: 1px solid rgba(255,255,255,0.1);
+}
+.s8 .stat-n {
+  font-size: 52px; font-weight: 900; color: #00b9f5; line-height: 1;
+}
+.s8 .stat-l {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 24px; color: rgba(255,255,255,0.45); margin-top: 6px;
+  text-align: center;
+}
+</style>
+</head>
+<body>
+<deck-stage width="1920" height="1080">
+
+  <!-- SLIDE 1: TITLE -->
+  <section class="s1" data-label="Title">
+    <img src="assets/cs-hybrid.jpg" alt="" style="position:absolute;right:0;top:0;width:960px;height:1080px;object-fit:cover;object-position:center;z-index:0;" />
+    <div style="position:absolute;right:0;top:0;width:960px;height:1080px;background:linear-gradient(to right,#032b43 0%,rgba(3,43,67,0.3) 60%,rgba(3,43,67,0.1) 100%);z-index:1;"></div>
+    <div class="content">
+      <div class="industry-tag">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#00b9f5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+        Professional Services
+      </div>
+      <h1>Adapting to the<br><span>Hybrid Work</span> Model</h1>
+      <p>How InSync Training helped a global consulting firm maintain consistent learning engagement across remote and on-site teams.</p>
+      <img class="logo" src="assets/logo-horizontal-white.svg" alt="InSync Training" />
+    </div>
+    <div class="slide-label">Case Study</div>
+  </section>
+
+  <!-- SLIDE 2: THE CHALLENGE -->
+  <section class="s2" data-label="The Challenge">
+    <div class="photo-col">
+      <img src="assets/cs-hybrid.jpg" alt="Hybrid challenge" />
+    </div>
+    <div class="content">
+      <div class="eyebrow" style="color:#0883cf">The Challenge</div>
+      <div class="accent-bar"></div>
+      <h2>Transitioning to<br>Hybrid — Without<br>Leaving Anyone Behind</h2>
+      <div class="problem-box">
+        <p>A leading global consulting firm sought to adapt to a hybrid work model to enhance flexibility and employee satisfaction. The transition posed challenges in ensuring equitable learning opportunities and maintaining consistent engagement across geographically dispersed teams.</p>
+      </div>
+      <div class="challenge-pills">
+        <div class="pill">Equitable access for all employees</div>
+        <div class="pill">Consistent engagement remotely</div>
+        <div class="pill">Inclusive content for all regions</div>
+        <div class="pill">Supportive learning culture</div>
+      </div>
+    </div>
+    <div class="logo-bug"><img src="assets/logo-horizontal-white.svg" alt="InSync" /></div>
+  </section>
+
+  <!-- SLIDE 3: CHALLENGES IDENTIFIED -->
+  <section class="s3" data-label="Challenges Identified">
+    <div class="bg-circle" style="width:700px;height:700px;right:-150px;top:-150px"></div>
+    <div class="bg-circle" style="width:400px;height:400px;left:-80px;bottom:-80px"></div>
+    <div class="inner">
+      <div class="eyebrow" style="color:#00b9f5">What We Found</div>
+      <div class="accent-bar"></div>
+      <h2>Four Core Challenges</h2>
+      <div class="grid">
+        <div class="card">
+          <div class="card-num">01</div>
+          <div class="card-text">
+            <h3>Equitable Learning Access</h3>
+            <p>Ensuring remote and on-site employees had equal access to learning opportunities regardless of location or time zone.</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-num">02</div>
+          <div class="card-text">
+            <h3>Sustaining High Engagement</h3>
+            <p>Maintaining high engagement levels across diverse working arrangements — home office, on-site, and everything between.</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-num">03</div>
+          <div class="card-text">
+            <h3>Content Accessibility</h3>
+            <p>Providing inclusive, consistently engaging learning content accessible across languages, formats, and devices.</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-num">04</div>
+          <div class="card-text">
+            <h3>Learning Culture</h3>
+            <p>Fostering a supportive learning culture that drives organizational growth even in a dispersed hybrid environment.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="logo-bug"><img src="assets/logo-horizontal-white.svg" alt="InSync" /></div>
+  </section>
+
+  <!-- SLIDE 4: OUR APPROACH -->
+  <section class="s4" data-label="Our Approach Overview">
+    <div class="top">
+      <div class="eyebrow" style="color:#00b9f5;margin-bottom:8px">How We Solved It</div>
+      <h2>Our Five-Part Approach</h2>
+      <p>InSync collaborated closely with the client's learning team to build a structured blended learning experience.</p>
+    </div>
+    <div class="approach-grid">
+      <div class="approach-item">
+        <div class="approach-num">01</div>
+        <div class="approach-icon" style="background:rgba(8,131,207,0.2)">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0883cf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+        </div>
+        <div class="approach-title">Flexible Learning Programs</div>
+        <div class="approach-desc">Needs analysis to identify preferences and develop hybrid programs combining virtual, e-learning, and downloadable materials.</div>
+      </div>
+      <div class="approach-item">
+        <div class="approach-num">02</div>
+        <div class="approach-icon" style="background:rgba(0,185,245,0.15)">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#00b9f5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+        </div>
+        <div class="approach-title">Virtual Classrooms &amp; Blended Learning</div>
+        <div class="approach-desc">Learning journeys combining interactive virtual sessions, structured coursework, and one-on-one mentorship.</div>
+      </div>
+      <div class="approach-item">
+        <div class="approach-num">03</div>
+        <div class="approach-icon" style="background:rgba(237,161,19,0.15)">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#eda113" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+        </div>
+        <div class="approach-title">Content Accessibility</div>
+        <div class="approach-desc">Subtitles, translations, and multi-format content ensuring engagement across locations and languages.</div>
+      </div>
+      <div class="approach-item">
+        <div class="approach-num">04</div>
+        <div class="approach-icon" style="background:rgba(59,167,191,0.15)">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#3ba7bf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        </div>
+        <div class="approach-title">Inclusive Learning Culture</div>
+        <div class="approach-desc">Regular virtual meetings and peer-to-peer knowledge sharing to promote belonging and continuous learning.</div>
+      </div>
+      <div class="approach-item">
+        <div class="approach-num">05</div>
+        <div class="approach-icon" style="background:rgba(8,131,207,0.2)">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0883cf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+        </div>
+        <div class="approach-title">Data Analytics</div>
+        <div class="approach-desc">Monitoring engagement, participation, and outcomes with feedback loops to continuously refine strategies.</div>
+      </div>
+    </div>
+    <div class="logo-bug"><img src="assets/logo-horizontal-white.svg" alt="InSync" /></div>
+  </section>
+
+  <!-- SLIDE 5: APPROACH DETAIL -->
+  <section class="s5" data-label="Approach Detail">
+    <div class="layout">
+      <div class="left">
+        <div class="eyebrow" style="color:#00b9f5">Deep Dive</div>
+        <div class="accent-bar"></div>
+        <h2>Making Hybrid Work for Every Learner</h2>
+        <p>By integrating real-time coaching, peer collaboration, and multi-format delivery, InSync created experiences that felt personal — regardless of where employees were located.</p>
+      </div>
+      <div class="right">
+        <div class="detail-card">
+          <div class="detail-icon" style="background:#e8f4fb">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0883cf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          </div>
+          <div>
+            <div class="tag">Virtual Classrooms</div>
+            <h3>Live, Interactive, and Scalable</h3>
+            <p>Designed learning journeys incorporating interactive virtual sessions, structured coursework, and real-time coaching for dynamic, engaging experiences across every location.</p>
+          </div>
+        </div>
+        <div class="detail-card">
+          <div class="detail-icon" style="background:#fff8e6">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#eda113" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          </div>
+          <div>
+            <div class="tag" style="background:#fff8e6;color:#b8820f">Accessibility</div>
+            <h3>Subtitles, Translations, Multi-Format</h3>
+            <p>Incorporated subtitles, translations, PDFs and audio formats ensuring seamless engagement for employees across locations and languages — no one left behind.</p>
+          </div>
+        </div>
+        <div class="detail-card">
+          <div class="detail-icon" style="background:#eef6f8">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0f698c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+          </div>
+          <div>
+            <div class="tag" style="background:#eef6f8;color:#0f698c">Data Analytics</div>
+            <h3>Continuous Measurement &amp; Refinement</h3>
+            <p>Implemented analytics to monitor engagement and participation. Feedback surveys drove ongoing content refinements to maintain relevance and engagement.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="logo-bug"><img src="assets/logo-mark-color.svg" alt="InSync" style="height:40px;opacity:0.5" /></div>
+  </section>
+
+  <!-- SLIDE 6: THE RESULTS -->
+  <section class="s6" data-label="The Results">
+    <img class="photo" src="assets/cs-workspace.jpg" alt="Results" />
+    <div class="photo-overlay"></div>
+    <div class="content">
+      <div class="eyebrow" style="color:#00b9f5">The Results</div>
+      <div class="accent-bar"></div>
+      <h2>Measurable Impact,<br>Lasting Change</h2>
+      <div class="results-grid">
+        <div class="result-card">
+          <div class="result-stat">30%</div>
+          <div class="result-title">Increased Employee Engagement</div>
+          <div class="result-desc">Rise in engagement within just six months of program implementation.</div>
+        </div>
+        <div class="result-card">
+          <div class="result-stat">↑</div>
+          <div class="result-title">Enhanced Learning Effectiveness</div>
+          <div class="result-desc">Personalized learning journeys through a blended approach improved skills development and knowledge transfer across the organization.</div>
+        </div>
+        <div class="result-card">
+          <div class="result-stat" style="color:#eda113">✦</div>
+          <div class="result-title">Higher Retention &amp; Satisfaction</div>
+          <div class="result-desc">Boosted employee satisfaction and retention rates, strengthening organizational resilience and long-term capability.</div>
+        </div>
+      </div>
+    </div>
+    <div class="logo-bug"><img src="assets/logo-horizontal-white.svg" alt="InSync" /></div>
+  </section>
+
+  <!-- SLIDE 7: ACTIONABLE ADVICE -->
+  <section class="s7" data-label="Actionable Advice">
+    <div class="top">
+      <div class="eyebrow" style="color:#00b9f5;margin-bottom:8px">Steps to Replicate This</div>
+      <h2>Cultivating Continuous Learning in Your Organization</h2>
+      <p>7 practical steps — ready to implement immediately.</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">01</div>
+        <div class="step-title">Skills Gap Analysis</div>
+        <div class="step-desc">Identify current and future skill needs through comprehensive analysis tied to business goals.</div>
+      </div>
+      <div class="step">
+        <div class="step-num">02</div>
+        <div class="step-title">Promote Lifelong Learning</div>
+        <div class="step-desc">Communicate the benefits of continuous learning through multiple channels to build buy-in.</div>
+      </div>
+      <div class="step">
+        <div class="step-num">03</div>
+        <div class="step-title">Diverse Learning Programs</div>
+        <div class="step-desc">Offer microlearning, virtual courses, workshops, and peer-to-peer sessions for flexibility.</div>
+      </div>
+      <div class="step">
+        <div class="step-num">04</div>
+        <div class="step-title">Leverage Technology</div>
+        <div class="step-desc">Integrate virtual classrooms and collaborative software for enhanced learning experiences.</div>
+      </div>
+    </div>
+    <div class="steps-row2">
+      <div class="step">
+        <div class="step-num">05</div>
+        <div class="step-title">Practical Application</div>
+        <div class="step-desc">Establish virtual labs and cross-functional teams for hands-on, real-world learning.</div>
+      </div>
+      <div class="step">
+        <div class="step-num">06</div>
+        <div class="step-title">Feedback Mechanisms</div>
+        <div class="step-desc">Gather employee feedback through surveys and performance reviews to drive improvement.</div>
+      </div>
+      <div class="step">
+        <div class="step-num">07</div>
+        <div class="step-title">Measure &amp; Communicate Success</div>
+        <div class="step-desc">Use KPIs to assess learning impact and share achievements transparently with leadership.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SLIDE 8: CTA -->
+  <section class="s8" data-label="Let's Work Together">
+    <div class="bg-circle" style="width:800px;height:800px;right:-200px;top:-200px"></div>
+    <div class="bg-circle" style="width:500px;height:500px;left:-100px;bottom:-100px"></div>
+    <div class="inner">
+      <img class="logo" src="assets/logo-horizontal-white.svg" alt="InSync Training" />
+      <h2>Ready to Build a <span>Hybrid Learning</span><br>Program That Works?</h2>
+      <p>With over 25 years of experience, InSync partners with organizations to design learning solutions that integrate your existing technology while maximizing learner engagement and performance.</p>
+      <div class="cta-row">
+        <a class="btn-primary" href="https://www.insynctraining.com/meet-expert" target="_blank">Schedule a Free Consultation</a>
+        <a class="btn-ghost" href="https://www.insynctraining.com/solutions" target="_blank">Explore Our Solutions</a>
+      </div>
+      <div class="stats">
+        <div>
+          <div class="stat-n">2M+</div>
+          <div class="stat-l">Employees Trained</div>
+        </div>
+        <div>
+          <div class="stat-n">25+</div>
+          <div class="stat-l">Years Experience</div>
+        </div>
+        <div>
+          <div class="stat-n">20+</div>
+          <div class="stat-l">Languages</div>
+        </div>
+        <div>
+          <div class="stat-n">18</div>
+          <div class="stat-l">Time Zones</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</deck-stage>
+</body>
+</html>
